@@ -36,3 +36,7 @@ flutter run
 
 ## Author
 Ali Khaled Ibn Al-Walid — Flutter Developer
+
+## License
+
+MIT. See [LICENSE](LICENSE).
